@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <style>
+      .container {
+        display: grid;
+        grid-template-areas:
+          "myheader   myheader  myheader "
+          "mycover     mycover  mycover"
+          " myside       myMain    myMain "
+          " myside      mybanner   mybanner  "
+          " myside      mypub       myimg   "
+          " myfooter     myfooter   myfooter";
+
+        grid-template-rows: 50px 400px 400px 200px 200px 50px;
+        grid-template-columns: 1fr 4fr 1fr;
+      }
+
+      header {
+        grid-area: myheader;
+      }
+      .cover {
+        grid-area: mycover;
+      }
+
+      aside {
+        grid-area: myside;
+      }
+      main {
+        grid-area: myMain;
+      }
+      .banner {
+        grid-area: mybanner;
+      }
+
+      .pub {
+        grid-area: mypub;
+      }
+      .img {
+        grid-area: myimg;
+      }
+
+      footer {
+        grid-area: myfooter;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <header>header</header>
+      <section class="cover">cover</section>
+      <aside>sidebar</aside>
+      <main>main</main>
+      <section class="banner">banner</section>
+      <section class="pub">pub</section>
+      <section class="img">img</section>
+      <footer>footer</footer>
+    </div>
+  </body>
+</html>

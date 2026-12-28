@@ -1,20 +1,41 @@
-* {
-  border-radius: 8px;
-  background-color: #2d2d2d;
-}
-
-.container {
-  border: 2px solid red;
-  margin: 50px auto;
-  width: 70%;
-}
-
-.child {
-  color: #dc143c;
-  background-color: #f1f1f1;
-  font-weight: 800;
-  font-size: 22px;
+body {
+  margin: 0px;
   text-align: center;
+}
 
-  padding: 40px;
+header {
+  border: solid 2px;
+  text-align: center;
+  background-color: blue;
+  color: white;
+  padding: 10px;
+}
+
+.cover {
+  background-color: aquamarine;
+  text-align: center;
+}
+
+aside {
+  background-color: brown;
+}
+
+main {
+  background-color: palevioletred;
+}
+
+.banner {
+  background-color: purple;
+}
+
+.pub {
+  background-color: green;
+}
+
+.img {
+  background-color: peru;
+}
+
+footer {
+  background-color: blue;
 }

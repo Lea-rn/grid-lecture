@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0px;
+      }
+      * {
+        text-align: center;
+      }
+
+      header {
+        border: solid 2px;
+        text-align: center;
+        background-color: blue;
+        color: white;
+        padding: 10px;
+      }
+
+      .cover {
+        background-color: aquamarine;
+        height: 200px;
+      }
+
+      aside {
+        background-color: brown;
+        height: 400px;
+        width: 30%;
+      }
+
+      main {
+        background-color: palevioletred;
+        height: 200px;
+      }
+
+      .banner {
+        background-color: purple;
+        height: 100px;
+      }
+
+      .pub {
+        background-color: green;
+        width: 70%;
+      }
+
+      .img {
+        background-color: peru;
+        height: 100px;
+        width: 30%;
+      }
+
+      footer {
+        background-color: blue;
+      }
+
+      .app {
+        display: flex;
+        flex-direction: row;
+      }
+      article {
+        display: flex;
+        flex-direction: row;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>header</header>
+      <section class="cover">cover</section>
+      <div class="app">
+        <aside>sidebar</aside>
+        <div style="width: 70%">
+          <main>main</main>
+          <section class="banner">banner</section>
+          <article>
+            <section class="pub">pub</section>
+            <section class="img">img</section>
+          </article>
+        </div>
+      </div>
+
+      <footer>footer</footer>
+    </div>
+  </body>
+</html>
